@@ -1,66 +1,86 @@
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/tr/tivibu.com.epg.xml"
 
-#EXTINF:-1 group-title="TR",TRT 1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
+# ========================================================
+# 🇹🇷 TÜRKİYE ULUSAL & HABER KANALLARI (OTOMATİK GÜNCEL)
+# ========================================================
 
-#EXTINF:-1 group-title="TR",TRT Spor
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/TRT1.png" group-title="TR: Ulusal",TRT 1 HD
+https://trn03.ercdn.net/trt1/index.m3u8
 
-#EXTINF:-1 group-title="TR",TRT Belgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ATV.png" group-title="TR: Ulusal",ATV HD
+https://atv-live.ercdn.net/atvhd/atvhd.m3u8
 
-#EXTINF:-1 group-title="TR",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/StarTV.png" group-title="TR: Ulusal",Star TV HD
+https://startv.daioncdn.net/startv/startv.m3u8
 
-########################
-# BELGESEL
-########################
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ShowTV.png" group-title="TR: Ulusal",Show TV HD
+https://showtv.daioncdn.net/showtv/showtv_720p.m3u8
 
-#EXTINF:-1 group-title="Documentary",DW Documentary
-https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/KanalD.png" group-title="TR: Ulusal",Kanal D HD
+https://kanald.daioncdn.net/kanald/kanald.m3u8
 
-#EXTINF:-1 group-title="Documentary",NASA TV
-https://ntv1.merakinet.com/ntv/video.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" group-title="TR: Ulusal",TV8 HD
+https://tv8.daioncdn.net/tv8/tv8.m3u8
 
-#EXTINF:-1 group-title="Documentary",CGTN Documentary
-https://livedoc.cgtn.com/1000d/prog_index.m3u8
+#EXTINF:-1 tvg-id="NOW.tr" group-title="TR: Ulusal",NOW TV HD
+https://now.daioncdn.net/now/now_720p.m3u8
 
-########################
-# FİLM
-########################
+#EXTINF:-1 tvg-id="TRTHaber.tr" group-title="TR: Haber",TRT Haber HD
+https://trn03.ercdn.net/trthaber/index.m3u8
 
-#EXTINF:-1 group-title="Movies",FilmRise Action
-https://apollo.production-public.tubi.io/live/ac-filmrise-action.m3u8
+#EXTINF:-1 tvg-id="NTV.tr" group-title="TR: Haber",NTV HD
+https://ntv.daioncdn.net/ntv/ntv_720p.m3u8
 
-#EXTINF:-1 group-title="Movies",FilmRise Sci-Fi
-https://apollo.production-public.tubi.io/live/ac-filmrise-scifi.m3u8
+# ========================================================
+# 🌍 GLOBAL BELGESEL KANALLARI (DOCUMENTARY)
+# ========================================================
 
-#EXTINF:-1 group-title="Movies",FilmRise Horror
-https://apollo.production-public.tubi.io/live/ac-filmrise-horror.m3u8
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",NASA TV UHD (Uzay ve Bilim)
+https://ntvpublic.akamaized.net/hls/live/2021708/NASA-NTV1-HLS/master.m3u8
 
-########################
-# SPOR
-########################
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",Documentary+ (Ödüllü Belgeseller)
+https://documentaryplus-amagi.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="Sports",FIFA+
-https://a.jsrdn.com/broadcast/4dcb05e5a3/+0000/high/c.m3u8
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",Red Bull TV (Doğa & Macera)
+https://rbmn-live.akamaized.net/hls/live/590945/BoB/master.m3u8
 
-#EXTINF:-1 group-title="Sports",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",WildEarth (Vahşi Yaşam Belgeselleri)
+https://wildearth-amagi.amagi.tv/playlist.m3u8
 
-########################
-# WRESTLING
-########################
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",CGTN Documentary (Kültür & Tarih)
+https://cgtn-doc-global.live.cgtn.com/1000d/prog_index.m3u8
 
-#EXTINF:-1 group-title="Wrestling",Fight Network
-https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+# ========================================================
+# ⚽ GLOBAL SPOR KANALLARI (SPORTS)
+# ========================================================
 
-########################
-# HABER
-########################
+#EXTINF:-1 tvg-id="TRTSpor.tr" group-title="GLOBAL: Spor",TRT Spor HD (Türkiye)
+https://trn03.ercdn.net/trtspor/index.m3u8
 
-#EXTINF:-1 group-title="News",BBC News
-https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news24_mobile_webcast_v2/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Fubo Sports Network
+https://fubosports-fubo.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="News",CNN International
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnngo.m3u8
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Real Madrid TV (İngilizce)
+https://rmtv-live.itv.apple.com/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Edge Sport (Ekstrem Sporlar)
+https://edgesport-edgesport.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",WPT (Dünya Poker Turu)
+https://worldpokertour-samsung.amagi.tv/playlist.m3u8
+
+# ========================================================
+# 🎬 GLOBAL FİLM KANALLARI (MOVIES & CINEMA)
+# ========================================================
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Rakuten TV Action Movies (Aksiyon)
+https://rakuten-actionmovies-1-eu.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Plex Free Movies (Yabancı Sinema)
+https://plex.tv/live/outputs/free-movies.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Filmrise Action (Aksiyon & Gerilim)
+https://filmrise-action-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",MyTime Movie Network (Romantik & Dram)
+https://mytime-samsung.amagi.tv/playlist.m3u8
