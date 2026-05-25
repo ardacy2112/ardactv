@@ -1,86 +1,67 @@
 #EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/tr/tivibu.com.epg.xml"
 
 # ========================================================
-# 🇹🇷 TÜRKİYE ULUSAL & HABER KANALLARI (OTOMATİK GÜNCEL)
+# 🇹🇷 TÜRKİYE ULUSAL & HABER HAVUZU (OTOMATİK GÜNCEL)
 # ========================================================
-
-#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/TRT1.png" group-title="TR: Ulusal",TRT 1 HD
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/TRT1.png" group-title="🔥 TR: ULUSAL KANALLAR",TRT 1 HD
 https://trn03.ercdn.net/trt1/index.m3u8
 
-#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ATV.png" group-title="TR: Ulusal",ATV HD
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ATV.png" group-title="🔥 TR: ULUSAL KANALLAR",ATV HD
 https://atv-live.ercdn.net/atvhd/atvhd.m3u8
 
-#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/StarTV.png" group-title="TR: Ulusal",Star TV HD
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/StarTV.png" group-title="🔥 TR: ULUSAL KANALLAR",Star TV HD
 https://startv.daioncdn.net/startv/startv.m3u8
 
-#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ShowTV.png" group-title="TR: Ulusal",Show TV HD
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/ShowTV.png" group-title="🔥 TR: ULUSAL KANALLAR",Show TV HD
 https://showtv.daioncdn.net/showtv/showtv_720p.m3u8
 
-#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/KanalD.png" group-title="TR: Ulusal",Kanal D HD
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://iptv-org.github.io/iptv/logos/KanalD.png" group-title="🔥 TR: ULUSAL KANALLAR",Kanal D HD
 https://kanald.daioncdn.net/kanald/kanald.m3u8
 
-#EXTINF:-1 tvg-id="TV8.tr" group-title="TR: Ulusal",TV8 HD
+#EXTINF:-1 tvg-id="TV8.tr" group-title="🔥 TR: ULUSAL KANALLAR",TV8 HD
 https://tv8.daioncdn.net/tv8/tv8.m3u8
 
-#EXTINF:-1 tvg-id="NOW.tr" group-title="TR: Ulusal",NOW TV HD
+#EXTINF:-1 tvg-id="NOW.tr" group-title="🔥 TR: ULUSAL KANALLAR",NOW TV HD
 https://now.daioncdn.net/now/now_720p.m3u8
 
-#EXTINF:-1 tvg-id="TRTHaber.tr" group-title="TR: Haber",TRT Haber HD
-https://trn03.ercdn.net/trthaber/index.m3u8
-
-#EXTINF:-1 tvg-id="NTV.tr" group-title="TR: Haber",NTV HD
-https://ntv.daioncdn.net/ntv/ntv_720p.m3u8
 
 # ========================================================
-# 🌍 GLOBAL BELGESEL KANALLARI (DOCUMENTARY)
+# 🎬 TÜM DÜNYA FİLM KANALLARI (MOVIES MASTER)
 # ========================================================
+#EXTINF:-1 group-title="🎬 GLOBAL: MOVIES (FİLMLER)",[İptv-Org] Tüm Dünya Film Kanalları Havuzu
+https://iptv-org.github.io/iptv/categories/movies.m3u
 
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",NASA TV UHD (Uzay ve Bilim)
-https://ntvpublic.akamaized.net/hls/live/2021708/NASA-NTV1-HLS/master.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",Documentary+ (Ödüllü Belgeseller)
-https://documentaryplus-amagi.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",Red Bull TV (Doğa & Macera)
-https://rbmn-live.akamaized.net/hls/live/590945/BoB/master.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",WildEarth (Vahşi Yaşam Belgeselleri)
-https://wildearth-amagi.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Belgesel",CGTN Documentary (Kültür & Tarih)
-https://cgtn-doc-global.live.cgtn.com/1000d/prog_index.m3u8
 
 # ========================================================
-# ⚽ GLOBAL SPOR KANALLARI (SPORTS)
+# ⚽ TÜM DÜNYA SPOR KANALLARI (SPORTS MASTER)
 # ========================================================
+#EXTINF:-1 group-title="⚽ GLOBAL: SPORTS (SPOR)",[İptv-Org] Tüm Dünya Spor Kanalları Havuzu
+https://iptv-org.github.io/iptv/categories/sports.m3u
 
-#EXTINF:-1 tvg-id="TRTSpor.tr" group-title="GLOBAL: Spor",TRT Spor HD (Türkiye)
-https://trn03.ercdn.net/trtspor/index.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Fubo Sports Network
-https://fubosports-fubo.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Real Madrid TV (İngilizce)
-https://rmtv-live.itv.apple.com/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",Edge Sport (Ekstrem Sporlar)
-https://edgesport-edgesport.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Spor",WPT (Dünya Poker Turu)
-https://worldpokertour-samsung.amagi.tv/playlist.m3u8
 
 # ========================================================
-# 🎬 GLOBAL FİLM KANALLARI (MOVIES & CINEMA)
+# 📺 TÜM DÜNYA DİZİ KANALLARI (SERIES MASTER)
 # ========================================================
+#EXTINF:-1 group-title="📺 GLOBAL: SERIES (DİZİLER)",[İptv-Org] Tüm Dünya Dizi Kanalları Havuzu
+https://iptv-org.github.io/iptv/categories/series.m3u
 
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Rakuten TV Action Movies (Aksiyon)
-https://rakuten-actionmovies-1-eu.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Plex Free Movies (Yabancı Sinema)
-https://plex.tv/live/outputs/free-movies.m3u8
+# ========================================================
+# 🌍 TÜM DÜNYA BELGESEL KANALLARI (DOCUMENTARY MASTER)
+# ========================================================
+#EXTINF:-1 group-title="🌿 GLOBAL: DOCUMENTARY (BELGESEL)",[İptv-Org] Tüm Dünya Belgesel Kanalları Havuzu
+https://iptv-org.github.io/iptv/categories/documentary.m3u
 
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",Filmrise Action (Aksiyon & Gerilim)
-https://filmrise-action-samsung.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="GLOBAL: Film",MyTime Movie Network (Romantik & Dram)
-https://mytime-samsung.amagi.tv/playlist.m3u8
+# ========================================================
+# 🗺️ TÜM DÜNYA ÜLKELERİ ANA ENDEKSİ (INDEX COUNTRY MASTER)
+# ========================================================
+#EXTINF:-1 group-title="🗺️ GLOBAL: TÜM ÜLKELER (ALL COUNTRIES)",[İptv-Org] Dünyadaki Tüm Ülkelerin Kanalları
+https://iptv-org.github.io/iptv/index.country.m3u
+
+
+# ========================================================
+# 🗂️ TÜM DÜNYA KATEGORİLER ANA ENDEKSİ (INDEX CATEGORY MASTER)
+# ========================================================
+#EXTINF:-1 group-title="🗂️ GLOBAL: TÜM KATEGORİLER (ALL CATEGORIES)",[İptv-Org] Dünyadaki Tüm Kategorilerin Kanalları
+https://iptv-org.github.io/iptv/index.category.m3u
