@@ -1,0 +1,111 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"
+
+########################
+# TÜRKİYE
+########################
+
+#EXTINF:-1 group-title="TR",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="TR",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="TR",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="TR",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="TR",A Haber
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
+
+########################
+# BELGESEL
+########################
+
+#EXTINF:-1 group-title="Documentary",DW Documentary
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+
+#EXTINF:-1 group-title="Documentary",NASA TV
+https://ntv1.merakinet.com/ntv/video.m3u8
+
+#EXTINF:-1 group-title="Documentary",CGTN Documentary
+https://livedoc.cgtn.com/1000d/prog_index.m3u8
+
+#EXTINF:-1 group-title="Documentary",Nature Vision
+https://amg01264-amg01264c1-rakutentv-us-2492.playouts.now.amagi.tv/playlist.m3u8
+
+########################
+# FİLM
+########################
+
+#EXTINF:-1 group-title="Movies",FilmRise Action
+https://apollo.production-public.tubi.io/live/ac-filmrise-action.m3u8
+
+#EXTINF:-1 group-title="Movies",FilmRise Sci-Fi
+https://apollo.production-public.tubi.io/live/ac-filmrise-scifi.m3u8
+
+#EXTINF:-1 group-title="Movies",FilmRise Horror
+https://apollo.production-public.tubi.io/live/ac-filmrise-horror.m3u8
+
+########################
+# SPOR
+########################
+
+#EXTINF:-1 group-title="Sports",FIFA+
+https://a.jsrdn.com/broadcast/4dcb05e5a3/+0000/high/c.m3u8
+
+#EXTINF:-1 group-title="Sports",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 group-title="Sports",Fight Network
+https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+
+########################
+# WWE / AEW / LUCHA
+########################
+
+#EXTINF:-1 group-title="Wrestling",Impact Wrestling
+https://d2ufshby0esxas.cloudfront.net/out/v1/8d1f0c5a8dfb4f95a5c3d98fcbf2f4f4/index.m3u8
+
+#EXTINF:-1 group-title="Wrestling",Fight Network 24/7
+https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+
+#EXTINF:-1 group-title="Wrestling",Combat Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01448-thefightnetworkfast-sportsgrid/playlist.m3u8
+
+########################
+# HABER
+########################
+
+#EXTINF:-1 group-title="News",BBC News
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news24_mobile_webcast_v2/pc_hd_abr_v2.mpd
+
+#EXTINF:-1 group-title="News",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnngo.m3u8
+
+#EXTINF:-1 group-title="News",Al Jazeera
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+########################
+# DÜNYA
+########################
+
+#EXTINF:-1 group-title="World",NHK World Japan
+https://nhkwlivehls-i.akamaihd.net/hls/live/2003458/nhkwlive-en/index.m3u8
+
+#EXTINF:-1 group-title="World",France 24
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="World",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/us.m3u8
+
+https://iptv-org.github.io/iptv/index.m3u
+
+https://iptv-org.github.io/iptv/categories/documentary.m3u
+
+https://iptv-org.github.io/iptv/categories/movies.m3u
+
+https://iptv-org.github.io/iptv/categories/movies.m3u
+
+https://iptv-org.github.io/iptv/categories/sports.m3u
